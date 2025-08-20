@@ -1,54 +1,4 @@
-/* .flex-container{
-    display: flex;
-    flex-direction:row;
-    justify-content: end;
-    align-items: end;
-    flex-wrap: wrap;
-    width: 100%;
-    height: 2000px;
-    background-color: beige;
-}
 
-.flex-item{
-    width: 200px;
-    height: 200px;
-    border: 5px black solid;
-}
-
-#d1{
-    background-color: aliceblue;
-    flex-shrink: 1;
-}
-
-#d2{
-    background-color: red;
-    flex-shrink: 1;
-}
-
-#d3{
-    background-color: greenyellow;
-    flex-shrink: 1;
-}
-
-#d4{
-    background-color: yellow;
-    flex-shrink: 1;
-}
-
-#d5{
-    background-color: orange;
-    flex-shrink: 1;
-}
-
-#d6{
-    background-color: plum;
-    flex-shrink: 3;
-}
-
-#d7{
-    background-color: turquoise;
-    flex-shrink: 1;
-} */
 
 
 .navbar{
@@ -56,7 +6,7 @@
     height: 30px;
     width: 100%;
     background-color: rgb(6, 54, 96);
-    color: white;
+    color:rosybrown;
     justify-content: space-between;
 }
 

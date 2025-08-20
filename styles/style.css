@@ -3,9 +3,9 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #1e1e2f;
+    background-color: brown;
     padding: 15px 30px;
-    color: white;
+    color: mediumturquoise;
   }
 
   .logo {
@@ -19,7 +19,7 @@
   }
 
   .nav-links a {
-    color: white;
+    color: mediumaquamarine;
     text-decoration: none;
     font-weight: 500;
     transition: color 0.2s;
@@ -31,7 +31,7 @@
 
   .login-btn {
     padding: 8px 16px;
-    background-color: ;
+    background-color: antiquewhite;
     border: none;
     border-radius: 4px;
     font-weight: bold;
